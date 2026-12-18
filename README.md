@@ -8,6 +8,8 @@
 
 It checks a Markdown vault that an AI agent keeps for you: broken links, edited source files, future dates, and work that never reached the log. It only reads, and it makes no model calls.
 
+**Needs:** Python 3. Obsidian does not have to be installed or open; the vault is plain files.
+
 Output for the demo vault that `scripts/make_demo_vault.py` builds (shortened after the sixth rule):
 
 ```
@@ -39,8 +41,6 @@ And the question a structure check cannot answer, "was the work written down?":
 MISSING  outputs/seed-order | newest file 2026-12-13 | last log never | outputs/seed-order/order draft.md
 RESULT: 1 folder(s) with work that the log does not mention
 ```
-
-**Needs:** Python 3. Obsidian does not have to be installed or open; the vault is plain files.
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg) ![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-582377.svg) ![Language: Python](https://img.shields.io/badge/language-Python-1F3026.svg)
 
